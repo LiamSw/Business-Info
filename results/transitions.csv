@@ -1,0 +1,20 @@
+activity,next,n,median_min,total_h,share_total_time_pct
+Vital sign check,Vital sign check,2229,71.0,3703.9,29.9
+Medicine dispensations,Vital sign check,1695,34.0,1714.4,13.8
+Vital sign check,Medicine dispensations,1440,37.0,1462.3,11.8
+Vital sign check,Discharge from the ED,1400,28.0,1057.5,8.5
+Medicine reconciliation,Vital sign check,630,51.0,762.4,6.2
+Triage in the ED,Vital sign check,992,2.0,712.6,5.8
+Medicine dispensations,Medicine dispensations,1177,11.0,667.4,5.4
+Triage in the ED,Medicine reconciliation,407,54.0,494.3,4.0
+Triage in the ED,Medicine dispensations,349,54.0,442.0,3.6
+Vital sign check,Medicine reconciliation,477,31.0,408.7,3.3
+Medicine reconciliation,Medicine dispensations,370,44.0,339.6,2.7
+Medicine dispensations,Discharge from the ED,291,36.0,266.8,2.2
+Triage in the ED,Discharge from the ED,72,134.5,182.4,1.5
+Medicine dispensations,Medicine reconciliation,173,13.0,73.3,0.6
+Medicine reconciliation,Discharge from the ED,57,47.0,68.5,0.6
+Medicine reconciliation,Medicine reconciliation,1063,1.0,30.9,0.2
+Enter the ED,Triage in the ED,1456,0.0,0.4,0.0
+Vital sign check,Triage in the ED,363,0.0,0.1,0.0
+Enter the ED,Vital sign check,363,0.0,0.0,0.0

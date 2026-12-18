@@ -1,0 +1,4 @@
+type,activity,n
+unexpected event at this position,Medicine reconciliation,1203
+unexpected event at this position,Medicine dispensations,315
+expected step missing,Vital sign check,231

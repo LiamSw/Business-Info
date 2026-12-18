@@ -1,0 +1,747 @@
+{
+ "noise": [
+  {
+   "variable": "temperature",
+   "min_plausible": 90,
+   "max_plausible": 110,
+   "rejected_values": 0
+  },
+  {
+   "variable": "heartrate",
+   "min_plausible": 20,
+   "max_plausible": 250,
+   "rejected_values": 7
+  },
+  {
+   "variable": "resprate",
+   "min_plausible": 4,
+   "max_plausible": 60,
+   "rejected_values": 4
+  },
+  {
+   "variable": "o2sat",
+   "min_plausible": 50,
+   "max_plausible": 100,
+   "rejected_values": 2
+  },
+  {
+   "variable": "sbp",
+   "min_plausible": 50,
+   "max_plausible": 280,
+   "rejected_values": 10
+  },
+  {
+   "variable": "dbp",
+   "min_plausible": 20,
+   "max_plausible": 180,
+   "rejected_values": 11
+  },
+  {
+   "variable": "pain",
+   "min_plausible": 0,
+   "max_plausible": 10,
+   "rejected_values": 561
+  }
+ ],
+ "deduplication": [
+  {
+   "activity": "Discharge from the ED",
+   "rows": 3652,
+   "events": 1820
+  },
+  {
+   "activity": "Enter the ED",
+   "rows": 1820,
+   "events": 1820
+  },
+  {
+   "activity": "Medicine dispensations",
+   "rows": 5802,
+   "events": 3337
+  },
+  {
+   "activity": "Medicine reconciliation",
+   "rows": 6112,
+   "events": 2120
+  },
+  {
+   "activity": "Triage in the ED",
+   "rows": 1820,
+   "events": 1820
+  },
+  {
+   "activity": "Vital sign check",
+   "rows": 5909,
+   "events": 5909
+  }
+ ],
+ "missing_per_case": [
+  {
+   "variable": "acuity",
+   "missing_pct": 3.1
+  },
+  {
+   "variable": "disposition",
+   "missing_pct": 0.0
+  },
+  {
+   "variable": "arrival_transport",
+   "missing_pct": 0.0
+  },
+  {
+   "variable": "temperature",
+   "missing_pct": 8.2
+  },
+  {
+   "variable": "heartrate",
+   "missing_pct": 6.6
+  },
+  {
+   "variable": "resprate",
+   "missing_pct": 7.4
+  },
+  {
+   "variable": "o2sat",
+   "missing_pct": 7.3
+  },
+  {
+   "variable": "sbp",
+   "missing_pct": 6.8
+  },
+  {
+   "variable": "dbp",
+   "missing_pct": 7.1
+  },
+  {
+   "variable": "pain",
+   "missing_pct": 10.7
+  }
+ ],
+ "audit": {
+  "raw_rows": 25115,
+  "rows_after_exact_duplicates": 25115,
+  "stays": 1820,
+  "temperatures_converted_C_to_F": 7,
+  "process_events": 16826,
+  "variants_before_deduplication": 1307,
+  "variants_after_deduplication": 896,
+  "variants_repeats_merged": 228,
+  "stays_without_discharge": 0,
+  "stays_zero_or_negative_duration": 0
+ },
+ "duration": {
+  "n": 1820,
+  "mean": 6.806262667887669,
+  "median": 5.016666666666667,
+  "p90": 12.475000000000012,
+  "max": 84.41666666666667,
+  "ci95_median": [
+   4.824999999999999,
+   5.193472222222223
+  ],
+  "shapiro_p": 1.1305969098801447e-53
+ },
+ "duration_by_acuity": [
+  {
+   "acuity": 1.0,
+   "n": 129,
+   "median": 4.58,
+   "p90": 9.55
+  },
+  {
+   "acuity": 2.0,
+   "n": 609,
+   "median": 6.1,
+   "p90": 17.78
+  },
+  {
+   "acuity": 3.0,
+   "n": 877,
+   "median": 4.87,
+   "p90": 10.85
+  },
+  {
+   "acuity": 4.0,
+   "n": 142,
+   "median": 2.85,
+   "p90": 5.13
+  },
+  {
+   "acuity": 5.0,
+   "n": 7,
+   "median": 1.47,
+   "p90": 5.55
+  }
+ ],
+ "duration_by_disposition": [
+  {
+   "disposition": "ADMITTED",
+   "n": 610,
+   "median": 5.6,
+   "p90": 11.76
+  },
+  {
+   "disposition": "ELOPED",
+   "n": 22,
+   "median": 4.11,
+   "p90": 7.81
+  },
+  {
+   "disposition": "EXPIRED",
+   "n": 3,
+   "median": 6.0,
+   "p90": 6.51
+  },
+  {
+   "disposition": "HOME",
+   "n": 1096,
+   "median": 4.6,
+   "p90": 12.09
+  },
+  {
+   "disposition": "LEFT AGAINST MEDICAL ADVICE",
+   "n": 6,
+   "median": 5.26,
+   "p90": 9.61
+  },
+  {
+   "disposition": "LEFT WITHOUT BEING SEEN",
+   "n": 24,
+   "median": 1.5,
+   "p90": 4.43
+  },
+  {
+   "disposition": "OTHER",
+   "n": 28,
+   "median": 2.61,
+   "p90": 16.54
+  },
+  {
+   "disposition": "TRANSFER",
+   "n": 31,
+   "median": 16.12,
+   "p90": 48.62
+  }
+ ],
+ "duration_by_arrival_transport": [
+  {
+   "arrival_transport": "AMBULANCE",
+   "n": 706,
+   "median": 5.96,
+   "p90": 16.53
+  },
+  {
+   "arrival_transport": "HELICOPTER",
+   "n": 9,
+   "median": 4.4,
+   "p90": 7.82
+  },
+  {
+   "arrival_transport": "OTHER",
+   "n": 8,
+   "median": 4.18,
+   "p90": 9.33
+  },
+  {
+   "arrival_transport": "UNKNOWN",
+   "n": 87,
+   "median": 2.77,
+   "p90": 5.9
+  },
+  {
+   "arrival_transport": "WALK IN",
+   "n": 1010,
+   "median": 4.63,
+   "p90": 10.77
+  }
+ ],
+ "kruskal_acuity": {
+  "H": 207.77076704541147,
+  "p": 8.014310350278286e-44,
+  "epsilon2": 0.117850690326382,
+  "n": 1764
+ },
+ "delay_first_care": [
+  {
+   "activity": "Medicine reconciliation",
+   "acuity": 1,
+   "n": 65,
+   "median_delay_min": 45.0
+  },
+  {
+   "activity": "Medicine reconciliation",
+   "acuity": 2,
+   "n": 397,
+   "median_delay_min": 65.0
+  },
+  {
+   "activity": "Medicine reconciliation",
+   "acuity": 3,
+   "n": 490,
+   "median_delay_min": 71.0
+  },
+  {
+   "activity": "Medicine reconciliation",
+   "acuity": 4,
+   "n": 55,
+   "median_delay_min": 54.0
+  },
+  {
+   "activity": "Medicine reconciliation",
+   "acuity": 5,
+   "n": 4,
+   "median_delay_min": 27.0
+  },
+  {
+   "activity": "Medicine dispensations",
+   "acuity": 1,
+   "n": 98,
+   "median_delay_min": 20.5
+  },
+  {
+   "activity": "Medicine dispensations",
+   "acuity": 2,
+   "n": 435,
+   "median_delay_min": 125.0
+  },
+  {
+   "activity": "Medicine dispensations",
+   "acuity": 3,
+   "n": 568,
+   "median_delay_min": 114.0
+  },
+  {
+   "activity": "Medicine dispensations",
+   "acuity": 4,
+   "n": 72,
+   "median_delay_min": 93.5
+  },
+  {
+   "activity": "Medicine dispensations",
+   "acuity": 5,
+   "n": 2,
+   "median_delay_min": 175.5
+  }
+ ],
+ "transitions": [
+  {
+   "activity": "Vital sign check",
+   "next": "Vital sign check",
+   "n": 2229,
+   "median_min": 71.0,
+   "total_h": 3703.9,
+   "share_total_time_pct": 29.9
+  },
+  {
+   "activity": "Medicine dispensations",
+   "next": "Vital sign check",
+   "n": 1695,
+   "median_min": 34.0,
+   "total_h": 1714.4,
+   "share_total_time_pct": 13.8
+  },
+  {
+   "activity": "Vital sign check",
+   "next": "Medicine dispensations",
+   "n": 1440,
+   "median_min": 37.0,
+   "total_h": 1462.3,
+   "share_total_time_pct": 11.8
+  },
+  {
+   "activity": "Vital sign check",
+   "next": "Discharge from the ED",
+   "n": 1400,
+   "median_min": 28.0,
+   "total_h": 1057.5,
+   "share_total_time_pct": 8.5
+  },
+  {
+   "activity": "Medicine reconciliation",
+   "next": "Vital sign check",
+   "n": 630,
+   "median_min": 51.0,
+   "total_h": 762.4,
+   "share_total_time_pct": 6.2
+  },
+  {
+   "activity": "Triage in the ED",
+   "next": "Vital sign check",
+   "n": 992,
+   "median_min": 2.0,
+   "total_h": 712.6,
+   "share_total_time_pct": 5.8
+  },
+  {
+   "activity": "Medicine dispensations",
+   "next": "Medicine dispensations",
+   "n": 1177,
+   "median_min": 11.0,
+   "total_h": 667.4,
+   "share_total_time_pct": 5.4
+  },
+  {
+   "activity": "Triage in the ED",
+   "next": "Medicine reconciliation",
+   "n": 407,
+   "median_min": 54.0,
+   "total_h": 494.3,
+   "share_total_time_pct": 4.0
+  },
+  {
+   "activity": "Triage in the ED",
+   "next": "Medicine dispensations",
+   "n": 349,
+   "median_min": 54.0,
+   "total_h": 442.0,
+   "share_total_time_pct": 3.6
+  },
+  {
+   "activity": "Vital sign check",
+   "next": "Medicine reconciliation",
+   "n": 477,
+   "median_min": 31.0,
+   "total_h": 408.7,
+   "share_total_time_pct": 3.3
+  },
+  {
+   "activity": "Medicine reconciliation",
+   "next": "Medicine dispensations",
+   "n": 370,
+   "median_min": 44.0,
+   "total_h": 339.6,
+   "share_total_time_pct": 2.7
+  },
+  {
+   "activity": "Medicine dispensations",
+   "next": "Discharge from the ED",
+   "n": 291,
+   "median_min": 36.0,
+   "total_h": 266.8,
+   "share_total_time_pct": 2.2
+  },
+  {
+   "activity": "Triage in the ED",
+   "next": "Discharge from the ED",
+   "n": 72,
+   "median_min": 134.5,
+   "total_h": 182.4,
+   "share_total_time_pct": 1.5
+  },
+  {
+   "activity": "Medicine dispensations",
+   "next": "Medicine reconciliation",
+   "n": 173,
+   "median_min": 13.0,
+   "total_h": 73.3,
+   "share_total_time_pct": 0.6
+  },
+  {
+   "activity": "Medicine reconciliation",
+   "next": "Discharge from the ED",
+   "n": 57,
+   "median_min": 47.0,
+   "total_h": 68.5,
+   "share_total_time_pct": 0.6
+  },
+  {
+   "activity": "Medicine reconciliation",
+   "next": "Medicine reconciliation",
+   "n": 1063,
+   "median_min": 1.0,
+   "total_h": 30.9,
+   "share_total_time_pct": 0.2
+  },
+  {
+   "activity": "Enter the ED",
+   "next": "Triage in the ED",
+   "n": 1456,
+   "median_min": 0.0,
+   "total_h": 0.4,
+   "share_total_time_pct": 0.0
+  },
+  {
+   "activity": "Vital sign check",
+   "next": "Triage in the ED",
+   "n": 363,
+   "median_min": 0.0,
+   "total_h": 0.1,
+   "share_total_time_pct": 0.0
+  },
+  {
+   "activity": "Enter the ED",
+   "next": "Vital sign check",
+   "n": 363,
+   "median_min": 0.0,
+   "total_h": 0.0,
+   "share_total_time_pct": 0.0
+  }
+ ],
+ "top10_coverage_pct": 22.307692307692307,
+ "top_variants": [
+  {
+   "variant": "Enter the ED > Triage in the ED > Vital sign check > Discharge from the ED",
+   "n": 77,
+   "pct": 4.2
+  },
+  {
+   "variant": "Enter the ED > Triage in the ED > Vital sign check > Vital sign check > Discharge from the ED",
+   "n": 59,
+   "pct": 3.2
+  },
+  {
+   "variant": "Enter the ED > Triage in the ED > Discharge from the ED",
+   "n": 49,
+   "pct": 2.7
+  },
+  {
+   "variant": "Enter the ED > Triage in the ED > Medicine dispensations > Vital sign check > Discharge from the ED",
+   "n": 46,
+   "pct": 2.5
+  },
+  {
+   "variant": "Enter the ED > Triage in the ED > Medicine reconciliation > Vital sign check > Discharge from the ED",
+   "n": 34,
+   "pct": 1.9
+  },
+  {
+   "variant": "Enter the ED > Triage in the ED > Vital sign check > Medicine reconciliation > Vital sign check > Discharge from the ED",
+   "n": 32,
+   "pct": 1.8
+  },
+  {
+   "variant": "Enter the ED > Triage in the ED > Vital sign check > Medicine dispensations > Vital sign check > Discharge from the ED",
+   "n": 32,
+   "pct": 1.8
+  },
+  {
+   "variant": "Enter the ED > Triage in the ED > Vital sign check > Vital sign check > Vital sign check > Discharge from the ED",
+   "n": 31,
+   "pct": 1.7
+  },
+  {
+   "variant": "Enter the ED > Vital sign check > Triage in the ED > Vital sign check > Discharge from the ED",
+   "n": 23,
+   "pct": 1.3
+  },
+  {
+   "variant": "Enter the ED > Vital sign check > Triage in the ED > Discharge from the ED",
+   "n": 23,
+   "pct": 1.3
+  }
+ ],
+ "model_quality": [
+  {
+   "model": "alpha",
+   "places": 4,
+   "transitions": 6,
+   "arcs": 6,
+   "fitness": 1.0,
+   "fitting_traces_pct": 100.0,
+   "precision": 0.661,
+   "generalization": 0.98,
+   "simplicity": 1.0
+  },
+  {
+   "model": "heuristic",
+   "places": 12,
+   "transitions": 20,
+   "arcs": 46,
+   "fitness": 0.894,
+   "fitting_traces_pct": 0.0,
+   "precision": 0.621,
+   "generalization": 0.914,
+   "simplicity": 0.533
+  },
+  {
+   "model": "inductive_0",
+   "places": 15,
+   "transitions": 18,
+   "arcs": 40,
+   "fitness": 1.0,
+   "fitting_traces_pct": 100.0,
+   "precision": 0.736,
+   "generalization": 0.971,
+   "simplicity": 0.702
+  },
+  {
+   "model": "inductive_02",
+   "places": 13,
+   "transitions": 15,
+   "arcs": 34,
+   "fitness": 0.996,
+   "fitting_traces_pct": 92.747,
+   "precision": 0.768,
+   "generalization": 0.974,
+   "simplicity": 0.7
+  },
+  {
+   "model": "reference",
+   "places": 15,
+   "transitions": 22,
+   "arcs": 44,
+   "fitness": 0.841,
+   "fitting_traces_pct": 0.0,
+   "precision": 0.972,
+   "generalization": 0.619,
+   "simplicity": 0.725
+  }
+ ],
+ "alignment_reference": {
+  "mean_fitness": 0.9368766348633186,
+  "conforming_pct": 53.13186813186813
+ },
+ "reference_deviations": [
+  {
+   "type": "unexpected event at this position",
+   "activity": "Medicine reconciliation",
+   "n": 1202
+  },
+  {
+   "type": "unexpected event at this position",
+   "activity": "Medicine dispensations",
+   "n": 315
+  },
+  {
+   "type": "expected step missing",
+   "activity": "Vital sign check",
+   "n": 232
+  }
+ ],
+ "rules": [
+  {
+   "rule": "R1 Entry first, discharge last",
+   "applicable": 1820,
+   "violations": 0,
+   "violations_pct": 0.0
+  },
+  {
+   "rule": "R2 Vital signs repeated after triage",
+   "applicable": 1820,
+   "violations": 178,
+   "violations_pct": 9.8
+  },
+  {
+   "rule": "R3 Reconciliation before the 1st dispensation",
+   "applicable": 1218,
+   "violations": 727,
+   "violations_pct": 59.7
+  },
+  {
+   "rule": "R4 Vital sign check after the last dispensation",
+   "applicable": 1218,
+   "violations": 299,
+   "violations_pct": 24.5
+  },
+  {
+   "rule": "R5 Triage abnormality followed by a check",
+   "applicable": 381,
+   "violations": 26,
+   "violations_pct": 6.8
+  }
+ ],
+ "phi_n": {
+  "included": 1600,
+  "excluded": 220,
+  "signatures": 15
+ },
+ "pattern_variants": [
+  {
+   "signature": "10000",
+   "n": 674,
+   "median_duration_h": 4.93,
+   "admitted_pct": 23.15,
+   "events": 7.0,
+   "fitness_reference": 0.95
+  },
+  {
+   "signature": "10001",
+   "n": 474,
+   "median_duration_h": 6.11,
+   "admitted_pct": 50.21,
+   "events": 9.0,
+   "fitness_reference": 0.92
+  },
+  {
+   "signature": "10100",
+   "n": 157,
+   "median_duration_h": 5.52,
+   "admitted_pct": 26.75,
+   "events": 8.0,
+   "fitness_reference": 0.94
+  },
+  {
+   "signature": "00000",
+   "n": 115,
+   "median_duration_h": 2.57,
+   "admitted_pct": 0.0,
+   "events": 5.0,
+   "fitness_reference": 0.95
+  },
+  {
+   "signature": "10101",
+   "n": 102,
+   "median_duration_h": 6.26,
+   "admitted_pct": 46.08,
+   "events": 10.0,
+   "fitness_reference": 0.94
+  }
+ ],
+ "pattern_effects": [
+  {
+   "property": "P1 acuity 1-3",
+   "n_yes": 1456,
+   "median_yes": 5.5,
+   "median_no": 2.7666666666666666,
+   "admitted_yes_pct": 34.34065934065934,
+   "admitted_no_pct": 0.6944444444444444,
+   "cliff_delta": 0.6352449633699633,
+   "p": 2.3617120459672523e-36,
+   "p_holm": 1.1808560229836261e-35
+  },
+  {
+   "property": "P5 ambulance arrival",
+   "n_yes": 602,
+   "median_yes": 6.1,
+   "median_no": 4.616666666666666,
+   "admitted_yes_pct": 49.16943521594684,
+   "admitted_no_pct": 20.541082164328657,
+   "cliff_delta": 0.2781010526035459,
+   "p": 1.0484978300887962e-20,
+   "p_holm": 4.1939913203551847e-20
+  },
+  {
+   "property": "P3 tachycardia (>100)",
+   "n_yes": 302,
+   "median_yes": 5.508333333333333,
+   "median_no": 5.116527777777778,
+   "admitted_yes_pct": 32.450331125827816,
+   "admitted_no_pct": 31.047765793528505,
+   "cliff_delta": 0.07331197257114863,
+   "p": 0.04693829442479977,
+   "p_holm": 0.1408148832743993
+  },
+  {
+   "property": "P4 hypoxemia (<90 %)",
+   "n_yes": 4,
+   "median_yes": 3.941666666666667,
+   "median_no": 5.166666666666667,
+   "admitted_yes_pct": 100.0,
+   "admitted_no_pct": 31.140350877192986,
+   "cliff_delta": -0.24749373433583954,
+   "p": 0.39229448122257504,
+   "p_holm": 0.7845889624451501
+  },
+  {
+   "property": "P2 fever (≥100 °F)",
+   "n_yes": 46,
+   "median_yes": 4.958333333333334,
+   "median_no": 5.166666666666667,
+   "admitted_yes_pct": 28.26086956521739,
+   "admitted_no_pct": 31.402831402831406,
+   "cliff_delta": -0.032510771641206415,
+   "p": 0.7068378171891412,
+   "p_holm": 0.7845889624451501
+  }
+ ]
+}

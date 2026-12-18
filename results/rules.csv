@@ -1,0 +1,6 @@
+rule,applicable,violations,violations_pct
+"R1 Entry first, discharge last",1820,0,0.0
+R2 Vital signs repeated after triage,1820,178,9.8
+R3 Reconciliation before the 1st dispensation,1218,727,59.7
+R4 Vital sign check after the last dispensation,1218,299,24.5
+R5 Triage abnormality followed by a check,381,26,6.8

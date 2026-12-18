@@ -1,0 +1,8 @@
+variable,min_plausible,max_plausible,rejected_values
+temperature,90,110,0
+heartrate,20,250,7
+resprate,4,60,4
+o2sat,50,100,2
+sbp,50,280,10
+dbp,20,180,11
+pain,0,10,561
